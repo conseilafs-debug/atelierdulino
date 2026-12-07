@@ -1,0 +1,30 @@
+name: Validation du site Astro
+on:
+  push:
+    branches:
+      - developpement-site-lino
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Installer les dependances
+        run: npm install --no-audit --no-fund
+      - name: Compiler le site statique
+        env:
+          PUBLIC_SITE_URL: https://example.com
+        run: npm run build
+      - name: Controler les fichiers generes
+        run: |
+          test -f dist/index.html
+          test -f dist/guides/index.html
+          test -f dist/sitemap.xml
+          test -f dist/robots.txt
+          test -f dist/404.html
+          test "$(find dist/guides -mindepth 2 -name index.html | wc -l)" -eq 15
