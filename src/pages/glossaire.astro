@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+const terms=[
+{term:'Aplat',definition:"Surface d'une estampe imprimée avec une teinte relativement uniforme.",slug:'encrage-linogravure'},
+{term:'Baren',definition:"Outil manuel qui répartit la pression au dos du papier lors d'une impression sans presse.",slug:'baren-linogravure'},
+{term:'Épreuve',definition:"Tirage d'essai utilisé pour contrôler le dessin, l'encrage et la pression avant une série.",slug:'imprimer-linogravure-sans-presse'},
+{term:'Encrage',definition:"Opération consistant à déposer un film d'encre sur les parties en relief de la plaque.",slug:'encrage-linogravure'},
+{term:'Gouge en U',definition:"Outil de gravure dont le profil incurvé sert notamment à évider des surfaces.",slug:'gouges-linogravure'},
+{term:'Gouge en V',definition:"Outil de gravure au profil anguleux utilisé pour créer des sillons plus fins.",slug:'gouges-linogravure'},
+{term:'Impression en relief',definition:"Technique dans laquelle les zones non creusées sont encrées puis transférées sur le support.",slug:'materiel-linogravure'},
+{term:'Linoléum',definition:"Matériau servant de support à la gravure, dans lequel les zones non imprimantes sont retirées.",slug:'plaque-linogravure-souple-ou-lino'},
+{term:'Matrice',definition:"Support gravé qui porte l'image destinée à être imprimée.",slug:'plaque-linogravure-souple-ou-lino'},
+{term:'Repérage',definition:"Méthode permettant de réaligner papier et matrices entre plusieurs tirages ou couleurs.",slug:'linogravure-plusieurs-couleurs'},
+{term:'Réduction',definition:"Procédé multicolore où une même matrice est gravée davantage entre les étapes d'impression.",slug:'linogravure-plusieurs-couleurs'},
+{term:'Rouleau encreur',definition:"Cylindre qui répartit l'encre sur les surfaces hautes de la matrice.",slug:'rouleau-encreur-linogravure'},
+{term:'Tirage',definition:"Exemplaire obtenu en transférant l'encre d'une matrice sur un support.",slug:'imprimer-linogravure-sans-presse'},
+{term:'Transfert',definition:"Report du dessin préparatoire sur la plaque avant la gravure.",slug:'transferer-dessin-sur-lino'}
+];
+---
+<Base title="Glossaire de la linogravure" description="Comprendre les termes de la linogravure : gouge, matrice, baren, encrage, repérage et impression en relief.">
+<div class="page"><p class="crumb"><a href="/">Accueil</a> / Glossaire</p><h1>Glossaire de la linogravure</h1><p class="intro">Les mots techniques essentiels pour mieux choisir son matériel et suivre les tutoriels, avec un guide associé à chaque terme.</p>
+<dl class="glossary-list">{terms.map(t=><div class="glossary-term"><dt>{t.term}</dt><dd>{t.definition}</dd><dd><a href={'/guides/'+t.slug}>Comprendre dans le guide</a></dd></div>)}</dl>
+<p>Ces définitions constituent des repères simples, sans remplacer la documentation spécifique des outils ou des encres utilisés.</p></div>
+</Base>
