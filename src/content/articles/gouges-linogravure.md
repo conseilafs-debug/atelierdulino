@@ -47,3 +47,30 @@ Sur une chute de plaque, comparer un trait droit, une courbe et une zone évidé
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Tableau des gestes : quelle forme de gouge mobiliser ?
+
+| Travail à réaliser | Profil à essayer | Vérification sur une chute |
+|---|---|---|
+| Tracer un contour fin | V étroite | Le sillon reste-t-il ouvert après l'encrage ? |
+| Retirer de petites surfaces | U de largeur modérée | Le bord conservé est-il suffisamment solide ? |
+| Évider un fond | U plus large | La plaque reste-t-elle stable sous l'effort ? |
+| Raccorder deux entailles | Gouge adaptée à l'espace | La jonction reste-t-elle nette à l'impression ? |
+
+Ces associations sont des points de départ, pas des règles universelles. Une gouge en V trop profonde peut fragiliser une ligne ; une gouge en U très large peut supprimer une zone que l'on voulait conserver.
+
+## Exercice de prise en main en quatre passages
+
+Commencer par immobiliser une petite plaque à l'aide d'une butée. Tracer quatre cases. Dans la première, creuser des lignes droites parallèles. Dans la deuxième, réaliser des courbes larges en tournant progressivement la plaque. Dans la troisième, retirer une petite surface autour d'un point qui doit rester imprimé. Dans la quatrième, faire varier la largeur des sillons sans approfondir brutalement la coupe.
+
+Encrer ensuite ce nuancier. Les zones retirées doivent apparaître claires. Observer les bords : des aspérités peuvent signaler une lame inadaptée, un effort trop important ou un matériau qui ne convient pas à la finesse recherchée.
+
+## Entretien et sécurité des tranchants
+
+Une gouge doit couper de façon contrôlée, sans exiger une force excessive. Inspecter le montage de la lame et suivre les indications du fabricant pour l'entretien. Les méthodes d'affûtage varient selon les outils ; une manipulation improvisée peut détériorer le profil. Ranger les lames dans un étui ou un logement protégé.
+
+Ne jamais tenir la plaque avec les doigts devant la direction de coupe. Un dérapage se produit vite lorsque le geste force. La priorité est de repositionner la plaque et de réduire l'effort, non d'appuyer davantage.
+
+## Quand investir dans des gouges supplémentaires ?
+
+Identifier d'abord le geste impossible avec les outils actuels. Un profil plus fin sert si les contours demandent une précision que votre matériel ne permet pas ; un profil plus large est utile si vous évidez régulièrement de grandes zones. Avant un nouvel achat, vérifier que le problème ne vient pas plutôt de la conception du motif ou de la plaque. Pour préparer vos supports, consultez [la comparaison des plaques](/guides/plaque-linogravure-souple-ou-lino).

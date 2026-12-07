@@ -47,3 +47,35 @@ Si les fiches des kits restent vagues, acheter séparément un petit assortiment
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Grille d'évaluation d'un coffret avant de commander
+
+Un coffret se juge en fonction du projet envisagé, et non de sa taille apparente. Pour une première carte monochrome, une petite plaque, un outil de gravure correctement fixé, un rouleau encreur et une encre adaptée au papier constituent une base cohérente. Un ensemble qui comprend dix accessoires secondaires mais ne précise pas le type d'encre laisse une incertitude sur son usage réel.
+
+| Question à poser | Réponse utile dans la fiche | Signal de prudence |
+|---|---|---|
+| Quelles gouges sont fournies ? | Profils et possibilités de remplacement | « Plusieurs outils » sans détail |
+| Quelle plaque est incluse ? | Matière, dimensions et épaisseur | Matériau inconnu |
+| Quelle est l'encre ? | Usage, type de nettoyage, conditionnement | Mention « peinture » sans usage gravure |
+| Le rouleau convient-il ? | Largeur utile et matière | Dimensions absentes |
+| Peut-on renouveler les consommables ? | Références identifiables | Fournitures sans référence |
+
+Une fiche incomplète ne prouve pas qu'un produit est mauvais ; elle empêche seulement de faire une recommandation fiable.
+
+## Trois profils d'acheteurs à distinguer
+
+**Pour découvrir un dimanche après-midi :** choisir un format limité, un dessin simple et des matériaux faciles à organiser. La priorité est de comprendre le rapport entre zones creusées et zones encrées, pas de réaliser immédiatement une grande série.
+
+**Pour pratiquer chaque semaine :** regarder la disponibilité des plaques et encres de remplacement. Un rouleau durable et un manche confortable deviennent plus importants que des accessoires spectaculaires présents une seule fois dans le coffret.
+
+**Pour offrir un kit :** vérifier la tranche d'âge visée, la notice, la présence d'outils coupants et les conditions de supervision. La linogravure implique des lames ; un coffret présenté comme « créatif » n'est pas forcément adapté à un enfant.
+
+## Après le déballage : contrôler avant de graver
+
+Déposer les pièces sur une table et identifier leur rôle. Vérifier la fixation et l'état des outils sans toucher directement les tranchants. Lire la notice de l'encre, protéger la zone de travail et mettre les consommables à l'écart de la nourriture. Consacrer une chute de plaque aux premiers sillons.
+
+L'exercice initial peut être un carré contenant une ligne fine, une courbe et un aplat évidé. En l'imprimant, on voit rapidement si le coffret permet effectivement les gestes essentiels. Une difficulté à obtenir un aplat ne suffit pas à incriminer immédiatement le kit : elle peut venir de la quantité d'encre ou de la pression.
+
+## Décider entre kit et achats séparés
+
+Le kit simplifie la liste de courses. Les achats séparés permettent un contrôle plus précis sur chaque composant et facilitent le renouvellement des consommables. La bonne décision dépend de l'information disponible et de la fréquence de pratique prévue. Consultez aussi [le matériel indispensable](/guides/materiel-linogravure) et [le guide des gouges](/guides/gouges-linogravure) pour décoder les composants.

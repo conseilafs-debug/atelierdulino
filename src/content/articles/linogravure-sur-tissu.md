@@ -47,3 +47,33 @@ Choisir un motif bicolore ou monochrome de petite taille, pratiquer sur des chut
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Choisir une encre réellement adaptée aux fibres
+
+Le terme « encre textile » doit être confirmé par la fiche du produit et les fibres conseillées. Vérifier la composition du tissu, les conditions d'application, le séchage et l'éventuelle fixation. Ne pas supposer qu'une encre utilisée sur papier résistera au lavage parce qu'elle adhère à la surface lors d'un premier tirage.
+
+Le tissu a une texture et une élasticité qui influencent la précision du motif. Une forme simple comportant de grands aplats peut être plus facile à rendre lisible qu'un dessin constitué uniquement de traits très fins.
+
+## Préparer un essai sur une chute
+
+Découper un échantillon de la même matière que le projet final. Le placer sur un support propre, le stabiliser et imprimer un petit motif. Laisser sécher ou fixer en respectant les instructions exactes du fabricant. Observer la netteté et l'éventuel débordement de l'encre avant d'imprimer l'objet définitif.
+
+Si la fiche prévoit une fixation thermique, appliquer exclusivement ses consignes et les précautions adaptées au textile. Ne pas inventer une température ou une durée de repassage applicable à toutes les encres.
+
+## Un exemple de projet progressif : le tote bag
+
+1. Choisir un sac en tissu compatible avec l'encre.
+2. Préparer un petit motif monochrome.
+3. Faire un tirage de contrôle sur une chute identique.
+4. Mettre une protection à l'intérieur du sac pour éviter un transfert au verso.
+5. Immobiliser le textile et transférer l'encre avec un geste maîtrisé.
+6. Appliquer les instructions de séchage et de fixation.
+7. Attendre les conditions de lavage prévues par le fabricant.
+
+Ces étapes structurent l'essai, mais ne garantissent pas la tenue d'une encre dont les caractéristiques n'ont pas été vérifiées.
+
+## Comprendre les causes d'un motif irrégulier
+
+Une zone claire peut provenir de la texture de la fibre, d'une pression imparfaite ou d'un encrage trop léger. Une bordure floue peut indiquer un mouvement du tissu ou une diffusion de l'encre. Tester un seul paramètre à la fois permet d'éviter de conclure trop vite qu'il faut acheter un autre outil.
+
+Pour les outils, consultez [le choix de l'encre](/guides/encre-linogravure), [le rouleau encreur](/guides/rouleau-encreur-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse).

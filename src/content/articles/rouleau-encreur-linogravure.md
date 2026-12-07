@@ -47,3 +47,30 @@ Enlever rapidement l'excédent, puis nettoyer selon les indications de l'encre e
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Choisir une largeur de rouleau selon le projet
+
+Pour une petite plaque, un rouleau d'une largeur proportionnée permet de couvrir le relief sans multiplier les débordements. Pour un grand aplat, un outil plus large peut réduire le nombre de passages, mais il faut toujours disposer d'une surface d'encrage assez grande. Mesurer la plaque et la surface réellement imprimée avant de choisir.
+
+| Situation | Point d'attention |
+|---|---|
+| Petit motif isolé | Maniabilité et précision du geste |
+| Aplat large | Régularité et largeur utile |
+| Détails fins | Éviter la surpression et les dépôts excessifs |
+| Plusieurs couleurs | Nettoyage rapide entre deux passages |
+
+Le diamètre et la souplesse influencent également la sensation de roulement. Les fiches qui n'indiquent ni matériau ni largeur exacte ne permettent pas une comparaison fiable.
+
+## Diagnostiquer les traces laissées par le rouleau
+
+Une bande plus sombre dans une impression peut venir d'un passage trop chargé, d'une pression irrégulière ou d'une surface abîmée. Avant de remplacer l'outil, étaler l'encre sur une plaque lisse et observer si la couche est homogène. Faire ensuite un tirage sur un motif simple, composé d'une surface pleine.
+
+Si la bande suit toujours le même endroit du rouleau, inspecter sa surface et vérifier son libre mouvement. Si le défaut change selon l'encrage, travailler plutôt la quantité d'encre et le nombre de passages. Ce protocole évite de confondre défaut matériel et geste instable.
+
+## Ce que vaut un deuxième rouleau
+
+Posséder deux rouleaux se justifie lorsqu'on travaille régulièrement avec des couleurs ou formulations différentes. Pour commencer, mieux vaut un seul outil correctement entretenu et un nettoyage adapté. Plusieurs rouleaux de qualité médiocre ne compensent pas une méthode d'encrage imparfaite.
+
+## Ranger sans marquer le cylindre
+
+Suivre les instructions du fabricant ; si possible, ranger le rouleau de sorte que son revêtement ne soit pas comprimé pendant de longues périodes. Inspecter le cylindre avant chaque séance et éviter les produits de nettoyage non compatibles. Les principes de nettoyage sont détaillés dans [notre guide d'entretien](/guides/nettoyer-rouleau-linogravure).

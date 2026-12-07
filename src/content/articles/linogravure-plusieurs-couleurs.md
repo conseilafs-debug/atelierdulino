@@ -47,3 +47,30 @@ Avant une série, produire quelques essais et noter la position des plaques, les
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Planifier une image en deux couches
+
+Avant de toucher aux plaques, dessiner la composition finale et attribuer une couleur à chaque partie. Éviter une première expérience trop complexe : deux aplats contrastés permettent déjà de comprendre le repérage, la superposition et le sens des passages.
+
+Prévoir des repères hors de la zone de dessin. Les feuilles doivent conserver la même orientation et la même marge pour chaque couleur. Un système simple et reproductible est souvent plus efficace qu'un montage complexe difficile à remettre en place.
+
+## Plaques séparées ou technique par réduction ?
+
+| Méthode | Principe | Point de vigilance |
+|---|---|---|
+| Plusieurs plaques | Chaque plaque imprime une partie de l'image | Le repérage entre plaques |
+| Réduction successive | Une même plaque est gravée davantage après un tirage | Les anciennes zones supprimées ne peuvent pas être retrouvées |
+
+Pour débuter, les plaques séparées peuvent faciliter les reprises. La réduction demande une planification stricte du nombre de feuilles dès le départ.
+
+## Tester le séchage et les superpositions
+
+Faire un essai sur une chute du papier prévu. Appliquer la première couleur, laisser sécher suivant les indications de l'encre puis réaliser la seconde. Observer le résultat de la superposition : les teintes peuvent changer lorsqu'une couche passe au-dessus d'une autre, selon leur formulation.
+
+Une encre qui semble sèche au toucher n'est pas nécessairement prête pour le passage suivant. Les temps doivent venir des recommandations du fabricant et d'observations réelles, pas d'une durée universelle inventée.
+
+## Corriger un décalage
+
+Si la deuxième plaque crée une bordure non souhaitée, vérifier la position du papier, les repères et l'orientation de chaque plaque. Réaliser des essais sur quelques feuilles avant de lancer une série. Une marge volontaire dans le dessin peut parfois rendre les petits décalages moins visibles.
+
+Pour compléter cette méthode, lisez [le transfert d'un dessin](/guides/transferer-dessin-sur-lino), [le choix du papier](/guides/papier-linogravure) et [l'encrage](/guides/encrage-linogravure).

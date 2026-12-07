@@ -47,3 +47,31 @@ Changer de plaque lorsqu'un problème identifié le justifie : manque de précis
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Comparer deux plaques sans se fier aux promesses commerciales
+
+Choisir un motif identique et réaliser une petite gravure dans chaque support avec la même gouge. Les résultats à observer sont la résistance de la matière au passage, la facilité de réaliser une courbe, la stabilité des parties laissées en relief et le rendu sur papier. Cette comparaison ne vaut que pour les matériaux réellement employés : deux produits vendus comme « plaques souples » peuvent avoir des propriétés différentes.
+
+| Critère | Question pratique |
+|---|---|
+| Résistance au creusement | Faut-il forcer pour obtenir le sillon ? |
+| Netteté des bords | Les traits proches restent-ils distincts ? |
+| Stabilité du relief | Les petites formes ne se déchirent-elles pas ? |
+| Encrage | Les surfaces hautes reçoivent-elles l'encre régulièrement ? |
+| Format | Peut-on imprimer sans presse sur toute la plaque ? |
+
+## Épaisseur, format et verso : les détails oubliés
+
+Avant un achat, contrôler la taille réelle de la surface utilisable. Certains supports possèdent un dos rigide ou une couche supplémentaire qui change la façon de les maintenir. L'épaisseur influence la compatibilité avec un dispositif de pression et la prise en main, mais n'indique pas à elle seule une meilleure qualité d'impression.
+
+Pour une première série, une plaque modeste offre plusieurs avantages : gravure plus rapide, moindre consommation d'encre et pression plus facile à répartir. Une grande plaque est intéressante lorsque le dessin et la méthode de tirage sont déjà maîtrisés.
+
+## Corriger une erreur : ce que le support permet réellement
+
+Une entaille trop profonde ne se « gomme » pas. On peut parfois modifier le dessin autour d'un défaut, réduire le contraste visé ou repartir sur une autre plaque. Les techniques de réparation dépendent du matériau ; mieux vaut éviter les colles ou solvants sans compatibilité démontrée.
+
+Les petits fragments qui restent en relief doivent être suffisamment épais pour résister aux passages répétés. Lors du transfert du dessin, garder une marge autour des zones fragiles et vérifier l'effet miroir avant le premier coup de gouge.
+
+## Une règle d'achat simple
+
+Commencer par une plaque dont la composition et les dimensions sont clairement documentées. S'il s'agit d'une pratique régulière, noter les références exactes pour pouvoir racheter le même support et comparer les résultats dans le temps. Les autres paramètres d'impression se trouvent dans [le guide de l'encrage](/guides/encrage-linogravure) et [le choix du papier](/guides/papier-linogravure).

@@ -47,3 +47,25 @@ Colorier sur une copie les zones qui seront retirées. Garder une version du des
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Le test de lecture dans un miroir
+
+Sur une feuille de brouillon, tracer un mot court et une forme asymétrique. Retourner ensuite la feuille contre une surface lumineuse, lorsque cela est possible, pour observer l'inversion. Ce principe aide à comprendre pourquoi des lettres reportées sans préparation ressortent à l'envers sur le tirage.
+
+Pour un dessin sans texte, l'effet miroir peut parfois être accepté comme un choix esthétique. Pour un logo ou une mention lisible, il doit être anticipé avant la gravure.
+
+## Préparer des traits adaptés à la gouge
+
+Simplifier le dessin au format final et distinguer les zones qui seront évidées. Un contour très serré est difficile à suivre lorsque le support est petit ou que l'outil possède un profil large. Reporter des zones lisibles vaut mieux que multiplier les détails impossibles à conserver en relief.
+
+## Vérifier le transfert avant de creuser
+
+Après le report, placer le dessin d'origine à côté de la plaque et comparer les grandes formes. Les zones essentielles sont-elles présentes ? Le texte sera-t-il orienté correctement après impression ? Les surfaces qui doivent rester imprimées ont-elles été clairement identifiées ?
+
+Prendre une photo ou conserver une copie du dessin original peut aider à retrouver des détails après les premières entailles. Ce n'est pas une preuve d'expérience ou un test commercial, simplement une méthode d'organisation.
+
+## Les méthodes à risque d'incompatibilité
+
+Certaines techniques de transfert proposées en ligne utilisent des solvants. Elles ne conviennent pas nécessairement à toutes les plaques et peuvent exposer à des produits inadaptés. Sans instructions du fabricant, privilégier les méthodes mécaniques et les papiers de transfert plutôt que des recettes improvisées.
+
+Poursuivre avec [le choix d'une plaque](/guides/plaque-linogravure-souple-ou-lino) et [la gravure des détails fins](/guides/linogravure-petits-details).

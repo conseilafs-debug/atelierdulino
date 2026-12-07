@@ -47,3 +47,29 @@ Si vous réalisez de nombreuses séries ou de grands formats, un équipement dé
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## À quel moment la pression devient-elle le vrai problème ?
+
+Un tirage incomplet n'est pas une preuve qu'il faut une presse. Commencer par regarder la plaque encrée : la surface est-elle couverte uniformément ? Vérifier ensuite que le papier ne glisse pas et que l'on frotte aussi les bords. Réaliser un nouvel essai sans modifier la gravure.
+
+Si le défaut reste localisé malgré un encrage correct et un papier adapté, la manière d'exercer la pression devient une piste plus probable. C'est alors qu'un baren de format approprié peut apporter de la régularité.
+
+## Comparer des solutions de pression
+
+| Solution | Avantage potentiel | Limite à anticiper |
+|---|---|---|
+| Cuillère lisse | Accessible pour les petits formats | Travail lent et localisé |
+| Baren manuel | Contact réparti sur une zone plus large | Nécessite un mouvement méthodique |
+| Presse dédiée au relief | Répétition plus facile de certains tirages | Encombrement, réglage, coût |
+
+Le choix dépend du format de la plaque, du volume de production et du type de papier. Vérifier les caractéristiques réelles d'une presse avant de supposer qu'elle convient à toutes les techniques.
+
+## Exercice de comparaison honnête
+
+Réaliser deux impressions successives du même petit motif : une avec l'outil manuel habituel, l'autre avec un baren si vous en disposez. Conserver la même encre et le même papier. Observer l'uniformité des aplats et les traces de déplacement, sans inventer des résultats. L'exercice permet surtout de connaître l'effet d'un changement d'outil dans votre propre contexte.
+
+## Calculer l'espace nécessaire
+
+Avant d'envisager une presse, dessiner son encombrement sur la table et prévoir l'espace permettant de placer les feuilles et de nettoyer les outils. Une machine difficile à installer peut freiner la pratique régulière. Les accessoires transportables restent intéressants dans un petit atelier.
+
+Pour commencer simplement, voir [l'impression à la main](/guides/imprimer-linogravure-sans-presse) et [les papiers adaptés](/guides/papier-linogravure).

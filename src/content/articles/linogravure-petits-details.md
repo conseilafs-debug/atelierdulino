@@ -47,3 +47,25 @@ Après quelques coupes, encrer et imprimer un petit tirage de travail. S'il manq
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Adapter le dessin à la taille imprimée
+
+Un motif dessiné en grand peut sembler lisible, puis perdre des détails lorsqu'il est réduit. Avant de le reporter sur la plaque, l'imprimer ou le dessiner au format final. Observer les points de jonction, les espaces entre deux lignes et les zones isolées. Les éléments qui paraissent fragiles dès ce stade risquent de disparaître au creusement ou lors des tirages.
+
+Éviter de compter exclusivement sur une gouge très fine pour compenser une composition trop serrée. Élargir les espaces négatifs améliore souvent davantage le rendu.
+
+## Le test des quatre textures
+
+Sur une chute, tracer quatre rectangles : hachures parallèles, croisillons, points et aplat évidé. Commencer par une faible profondeur de coupe. Encrer puis imprimer le résultat avec la même quantité d'encre. Les traits qui se remplissent révèlent parfois un encrage trop épais ; ceux qui s'effondrent montrent une fragilité du relief.
+
+Noter le profil employé dans chaque case. Le nuancier devient un outil de préparation pour les futurs motifs : plutôt que de deviner, on dispose d'un exemple concret de ce que la plaque et les gouges permettent réellement.
+
+## Préserver la solidité de l'image
+
+Une zone imprimante très fine entourée de sillons profonds peut se casser. Conserver des ponts de matière aux jonctions, limiter les coupes qui se croisent trop près du bord et ne pas chercher à retirer toute la profondeur en un seul geste. Les outils doivent toujours travailler à l'écart des doigts.
+
+Si une erreur apparaît, évaluer si la forme peut être simplifiée plutôt que tenter de récupérer une partie détachée par un collage improvisé.
+
+## Distinguer gravure et impression
+
+Un détail absent du tirage ne provient pas nécessairement d'une erreur de gravure. Vérifier la plaque avant l'encrage, puis une fois l'encre appliquée. Si le détail est encore net sur la plaque mais invisible sur papier, essayer un encrage plus mince et une pression maîtrisée. Pour ce diagnostic, consultez [l'encrage](/guides/encrage-linogravure) et [les profils de gouges](/guides/gouges-linogravure).

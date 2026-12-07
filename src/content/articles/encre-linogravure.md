@@ -47,3 +47,33 @@ Un petit conditionnement peut suffire à l'apprentissage. Prévoir plusieurs cou
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Lire une étiquette d'encre avant l'achat
+
+Une dénomination comme « encre noire » n'est pas suffisante. Il faut relever l'usage annoncé, la nature du nettoyage, la compatibilité avec la méthode d'impression et, si nécessaire, les instructions de fixation. Une encre qui fonctionne sur une feuille ne garantit pas la résistance au lavage d'un tissu.
+
+| Indication | Utilité pour l'atelier |
+|---|---|
+| Impression en relief | Confirme la destination générale du produit |
+| Support conseillé | Prévient les applications inadaptées |
+| Nettoyage | Permet de préparer le matériel d'entretien |
+| Temps de séchage | Facilite l'organisation des tirages |
+| Fixation éventuelle | Indispensable si l'usage textile l'exige |
+
+Les caractéristiques peuvent dépendre de la couleur et de la gamme : contrôler la référence exacte plutôt que supposer qu'une marque possède une formulation unique.
+
+## Observer la consistance pendant l'encrage
+
+Déposer une petite portion d'encre sur une surface lisse puis l'étaler jusqu'à obtenir une couche qui couvre le rouleau de façon régulière. Un dépôt épais peut former des paquets et combler les sillons fins. Un dépôt insuffisant peut laisser des plages mal imprimées. Pour distinguer ces causes d'un problème de pression, conserver le même papier durant les essais.
+
+La sensation au rouleau et la manière dont l'encre se comporte varient selon la formulation. Plutôt que de suivre une quantité universelle, ajouter progressivement de l'encre, imprimer un petit tirage et relever le résultat.
+
+## Préparer une séance avec deux couleurs
+
+Commencer par des échantillons indépendants : un motif imprimé avec chaque couleur et une petite zone de superposition. Vérifier que l'encre précédente est suffisamment sèche avant un nouveau passage selon les recommandations du fabricant. L'opacité et le rendu des mélanges doivent être observés sur le papier réellement choisi.
+
+Nettoyer les rouleaux entre deux formulations incompatibles. Réserver éventuellement un rouleau à une couleur lors d'une série importante peut simplifier le travail, mais ce n'est pas un besoin de départ.
+
+## Stockage et précautions
+
+Refermer les contenants, respecter les indications de stockage et garder l'atelier ventilé conformément aux fiches produit. Ne pas utiliser de diluants ou de produits ménagers au hasard. Pour approfondir les gestes, lire [la préparation d'un film d'encre](/guides/encrage-linogravure) et [le nettoyage des outils](/guides/nettoyer-rouleau-linogravure).

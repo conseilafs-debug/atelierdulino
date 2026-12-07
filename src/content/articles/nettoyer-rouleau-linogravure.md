@@ -47,3 +47,32 @@ Conserver les encres fermées, les gouges rangées en sécurité et les plaques 
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Ranger le poste de nettoyage dans le bon ordre
+
+Commencer par séparer le matériel propre des outils encore encrés. Retirer l'excédent selon les consignes de l'encre avant d'ajouter un produit de nettoyage. Préparer un espace qui protège la table et ne laisse pas les gouges tranchantes mélangées aux chiffons.
+
+Un nettoyage improvisé pendant que les tirages sèchent peut entraîner des traces accidentelles sur le papier. Ranger d'abord les œuvres dans une zone où elles ne seront plus manipulées.
+
+## Choisir la méthode selon l'encre
+
+| Question | Où trouver la réponse |
+|---|---|
+| L'encre se nettoie-t-elle à l'eau ? | Étiquette et notice du fabricant |
+| Un nettoyant particulier est-il conseillé ? | Fiche technique du produit |
+| Le rouleau supporte-t-il ce nettoyant ? | Notice du rouleau |
+| Faut-il des précautions supplémentaires ? | Fiche de sécurité de l'encre |
+
+Éviter de substituer un solvant générique à un produit spécifié. Certaines matières de rouleaux peuvent être altérées par des traitements inadaptés. La compatibilité doit être vérifiée pour les deux produits.
+
+## Protéger les outils de gravure
+
+Après avoir retiré les résidus, sécher les outils selon leur matière et replacer les protections sur les tranchants. Ranger les gouges à l'écart du bord de la table et des mains susceptibles de fouiller dans une boîte. Contrôler la fixation des lames avant la séance suivante.
+
+Une gouge qui accroche brutalement ou nécessite beaucoup de force peut demander un entretien, un remplacement ou un outil mieux adapté au matériau. Ne pas compenser avec une pression dangereuse.
+
+## Mettre en place une routine de fin de séance
+
+Un petit inventaire suffit : rouleau nettoyé, plaque identifiée, encre refermée, papier mis à sécher et gouges protégées. Prévoir un emplacement fixe pour chaque catégorie d'outil. L'organisation réduit le risque de contamination de couleur et prolonge la durée de vie de l'équipement.
+
+Pour approfondir, consultez [le guide des encres](/guides/encre-linogravure) et [le choix d'un rouleau](/guides/rouleau-encreur-linogravure).

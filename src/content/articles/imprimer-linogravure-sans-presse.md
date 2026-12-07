@@ -47,3 +47,25 @@ Une presse peut devenir pertinente si les formats grandissent, si la régularit�
 Ce sujet se complète par les guides sur [le matériel de base](/guides/materiel-linogravure), [les techniques d'encrage](/guides/encrage-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse). En cas de doute, revenir à un petit format et modifier un seul paramètre à la fois : la progression reste plus facile à observer.
 
 *Note éditoriale : cette page présente des conseils généraux documentaires, sans expérience personnelle fictive ni recommandation de produit non vérifié. Les consignes des fabricants restent prioritaires pour chaque outil et chaque encre.*
+
+## Trois méthodes de transfert de pression à comparer
+
+La cuillère permet une pression localisée : elle demande du temps, mais peut être utile pour observer progressivement une petite impression. Le baren offre une surface de contact plus étendue. Un outil de frottage lisse et adapté peut également fonctionner, à condition de ne pas déchirer le papier. Aucun de ces moyens ne transforme automatiquement un mauvais encrage en bon tirage.
+
+**Étape commune à toutes les méthodes :** stabiliser la plaque, positionner la feuille et éviter tout glissement. La pression doit être répartie jusqu'aux bords du motif, sans écrasement excessif.
+
+## Construire un repérage simple sans machine
+
+Poser la plaque dans un angle fixe d'un support stable. Marquer deux repères de positionnement pour la feuille, en dehors de la zone à imprimer. Répéter ce geste lors de chaque tirage. Cela aide à conserver la marge de l'image et devient particulièrement utile lorsqu'on travaille avec plusieurs passages de couleur.
+
+Dans une première série, choisir un papier de même format et travailler sur une surface propre. Les variations d'humidité, de papier ou d'encrage peuvent modifier le résultat même si les repères sont parfaits.
+
+## Comparer les résultats sans interprétation hâtive
+
+Produire trois tirages d'un même dessin. Pour chacun, noter l'outil de pression employé, le papier et la durée approximative du frottage. Une zone claire n'indique pas forcément une pression insuffisante : elle peut aussi révéler un encrage trop léger ou un papier difficile à imprimer.
+
+Observer l'ensemble de la plaque avant de modifier la pression. En cas de doute, consulter [le guide sur l'encrage](/guides/encrage-linogravure) et [le papier d'impression](/guides/papier-linogravure).
+
+## Pourquoi la presse peut attendre
+
+Tant que le format reste modeste et que les impressions manuelles conviennent, une presse n'est pas indispensable. L'intérêt d'une machine augmente avec le volume des tirages ou la difficulté à exercer une pression homogène. Pour décider, comparer [baren et presse](/guides/baren-linogravure) plutôt que d'acheter uniquement pour corriger un premier essai imparfait.
