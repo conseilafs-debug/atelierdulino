@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {site} from '../data/site.js';
+---
+<Base title="Mentions légales" description="Mentions légales de L'Atelier du Lino."><div class="page"><h1>Mentions légales</h1><p class="note">Coordonnées à compléter et à contrôler avant publication.</p><h2>Éditeur</h2><p>Éditeur : {site.editor}<br/>Statut : {site.legalStatus}<br/>Adresse : {site.address}<br/>Contact : {site.email||'[e-mail à compléter]'}<br/>Directeur de publication : {site.director}</p><h2>Hébergement prévu</h2><p>Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis. <a href="https://www.cloudflare.com/">cloudflare.com</a>.</p><h2>Droits d'auteur</h2><p>Textes, illustrations et créations originales sont protégés dans les conditions prévues par le droit applicable. Les marques citées appartiennent à leurs titulaires.</p></div></Base>

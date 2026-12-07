@@ -1,0 +1,1 @@
+export function GET({site}){const base=(site||new URL('https://example.com')).toString().replace(/\/$/,'');return new Response('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n',{headers:{'Content-Type':'text/plain; charset=utf-8'}});}

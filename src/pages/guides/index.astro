@@ -1,0 +1,4 @@
+---
+import Base from '../../layouts/Base.astro';import {articles} from '../../lib/articles.js';
+---
+<Base title="Tous les guides" description="Guides de linogravure : matériel, encres, gouges, techniques et impression sans presse."><section class="section"><div class="wrap"><h1>Tous les guides</h1><p class="intro">Quinze ressources pour choisir votre matériel et apprendre des gestes précis.</p><div class="grid">{articles.map(a=><article class="tile"><span class="tag">Guide</span><h3><a href={'/guides/'+a.slug}>{a.title}</a></h3><p>{a.description}</p></article>)}</div></div></section></Base>
