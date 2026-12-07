@@ -1,6 +1,6 @@
 ---
 title: "Lino traditionnel ou plaque souple : que choisir ?"
-description: "Lino traditionnel ou plaque souple : que choisir  : méthode pratique et critères pour progresser en linogravure."
+description: "Lino classique ou plaque de gravure souple : comparer les supports et les sensations de coupe."
 category: "outils-materiel"
 keyword: "plaque linogravure souple ou lino"
 order: 4
@@ -78,7 +78,7 @@ Commencer par une plaque dont la composition et les dimensions sont clairement d
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — linoléum traditionnel](https://www.essdee.co.uk/lino-product-details/)
 - [Jackson's Art — choix des supports](https://www.jacksonsart.com/techniques/printmaking/relief-and-lino-printing)

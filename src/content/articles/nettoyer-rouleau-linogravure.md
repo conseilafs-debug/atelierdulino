@@ -1,6 +1,6 @@
 ---
 title: "Comment nettoyer ses rouleaux et ses outils après une séance ?"
-description: "Comment nettoyer ses rouleaux et ses outils après une séance  : méthode pratique et critères pour progresser en linogravure."
+description: "Nettoyer rouleaux et gouges après une séance selon l'encre et les consignes des fabricants."
 category: "atelier-entretien"
 keyword: "nettoyer rouleau linogravure"
 order: 14
@@ -79,7 +79,7 @@ Pour approfondir, consultez [le guide des encres](/guides/encre-linogravure) et 
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — instructions de nettoyage](https://www.essdee.co.uk/lino-product-details/)
 - [Jackson's Art — entretien du matériel](https://www.jacksonsart.com/blog/2021/10/04/linocut-printmaking-for-beginners/)

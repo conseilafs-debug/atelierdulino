@@ -1,6 +1,6 @@
 ---
 title: "Gouges de linogravure : comprendre les formes V, U et les tailles"
-description: "Gouges de linogravure : comprendre les formes V, U et les tailles : méthode pratique et critères pour progresser en linogravure."
+description: "Gouges de linogravure en V ou en U : comprendre leurs profils et mieux choisir leurs tailles."
 category: "outils-materiel"
 keyword: "gouge linogravure"
 order: 3
@@ -77,7 +77,7 @@ Identifier d'abord le geste impossible avec les outils actuels. Un profil plus f
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — gouges et utilisation](https://www.essdee.co.uk/lino-cutters-product-details/)
 - [Jackson's Art — principes de gravure](https://www.jacksonsart.com/blog/2024/10/11/a-guide-to-linocut-printmaking/)

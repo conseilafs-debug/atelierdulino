@@ -1,6 +1,6 @@
 ---
 title: "Quelle encre choisir pour la linogravure ?"
-description: "Quelle encre choisir pour la linogravure  : méthode pratique et critères pour progresser en linogravure."
+description: "Choisir une encre de linogravure pour papier ou textile : compatibilité, encrage et nettoyage."
 category: "outils-materiel"
 keyword: "encre linogravure"
 order: 5
@@ -80,7 +80,7 @@ Refermer les contenants, respecter les indications de stockage et garder l'ateli
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Jackson's Art — encres pour l'impression en relief](https://www.jacksonsart.com/a-guide-to-printmaking)
 - [Speedball — gammes d'encres pour impression en relief](https://www.speedballart.com/wp-content/uploads/2025/02/Speedball-Catalog-Block-Printing.pdf)

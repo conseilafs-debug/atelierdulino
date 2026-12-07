@@ -1,6 +1,6 @@
 ---
 title: "Réaliser ses premières impressions sur tissu"
-description: "Réaliser ses premières impressions sur tissu : méthode pratique et critères pour progresser en linogravure."
+description: "Imprimer sur tissu en linogravure : choix des encres, préparation et entretien du textile."
 category: "projets-creatifs"
 keyword: "linogravure sur tissu"
 order: 15
@@ -80,7 +80,7 @@ Pour les outils, consultez [le choix de l'encre](/guides/encre-linogravure), [le
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Speedball — impression textile en relief](https://www.speedballart.com/fabric-block-printing-starter-kit/)
 - [Stanley Museum of Art — démonstration sur textile](https://stanleymuseum.uiowa.edu/news/2024/10/diy-block-printing)

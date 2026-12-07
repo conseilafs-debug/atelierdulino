@@ -1,6 +1,6 @@
 ---
 title: "Quel papier utiliser pour réussir ses impressions ?"
-description: "Quel papier utiliser pour réussir ses impressions  : méthode pratique et critères pour progresser en linogravure."
+description: "Papier pour linogravure : texture, grammage, absorption et méthodes pour comparer les rendus."
 category: "outils-materiel"
 keyword: "papier linogravure"
 order: 10
@@ -72,7 +72,7 @@ Un papier d'impression dédié peut améliorer le confort de travail, mais un d�
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Jackson's Art — caractéristiques des papiers](https://www.jacksonsart.com/en-ca/a-guide-to-paper)
 - [Jackson's Art — papiers pour linogravure](https://www.jacksonsart.com/techniques/getting-started-with-lino-block-printing)

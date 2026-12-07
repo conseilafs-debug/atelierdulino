@@ -1,6 +1,6 @@
 ---
 title: "Baren ou presse : à quel moment investir ?"
-description: "Baren ou presse : à quel moment investir  : méthode pratique et critères pour progresser en linogravure."
+description: "Baren ou presse : avantages, limites et critères avant de s'équiper pour l'impression en relief."
 category: "outils-materiel"
 keyword: "baren linogravure"
 order: 11
@@ -76,7 +76,7 @@ Pour commencer simplement, voir [l'impression à la main](/guides/imprimer-linog
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — baren et impression sans presse](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
 - [Jackson's Art — pression et outils de gravure](https://www.jacksonsart.com/a-guide-to-printmaking)

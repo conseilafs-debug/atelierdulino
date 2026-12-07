@@ -1,6 +1,6 @@
 ---
 title: "Imprimer une linogravure sans presse : les méthodes manuelles"
-description: "Imprimer une linogravure sans presse : les méthodes manuelles : méthode pratique et critères pour progresser en linogravure."
+description: "Imprimer sans presse : méthode à la cuillère, au baren, repérage du papier et conseils de pression."
 category: "techniques"
 keyword: "imprimer linogravure sans presse"
 order: 9
@@ -72,7 +72,7 @@ Tant que le format reste modeste et que les impressions manuelles conviennent, u
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — utilisation d'un baren](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
 - [Jackson's Art — impression à la main](https://www.jacksonsart.com/techniques/printmaking/relief-and-lino-printing)

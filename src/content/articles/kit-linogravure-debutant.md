@@ -1,6 +1,6 @@
 ---
 title: "Kit de linogravure : comment vérifier ce qu'il contient vraiment ?"
-description: "Kit de linogravure : comment vérifier ce qu'il contient vraiment  : méthode pratique et critères pour progresser en linogravure."
+description: "Choisir un kit de linogravure : vérifier les gouges, plaques, encres et accessoires sans se fier au nombre de pièces."
 category: "bien-debuter"
 keyword: "kit linogravure débutant"
 order: 2
@@ -82,7 +82,7 @@ Le kit simplifie la liste de courses. Les achats séparés permettent un contrô
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — contenu d'un kit de linogravure](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
 - [Essdee — kit d'initiation](https://www.essdee.co.uk/linocut-taster-kit-product-details/)

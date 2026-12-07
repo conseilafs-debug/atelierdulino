@@ -1,6 +1,6 @@
 ---
 title: "Le matériel indispensable pour commencer la linogravure"
-description: "Le matériel indispensable pour commencer la linogravure : méthode pratique et critères pour progresser en linogravure."
+description: "Matériel de linogravure : les indispensables pour composer un petit atelier et éviter les achats inutiles."
 category: "bien-debuter"
 keyword: "materiel linogravure"
 order: 1
@@ -120,7 +120,7 @@ Ces guides développent les critères techniques sans présenter comme vérifié
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Jackson's Art — matériel de départ](https://www.jacksonsart.com/blog/2021/10/04/linocut-printmaking-for-beginners/)
 - [Essdee — mode d'emploi d'un kit](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)

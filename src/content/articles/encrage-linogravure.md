@@ -1,6 +1,6 @@
 ---
 title: "Comment étaler correctement l'encre avant impression ?"
-description: "Comment étaler correctement l'encre avant impression  : méthode pratique et critères pour progresser en linogravure."
+description: "Réussir l'encrage d'une plaque : quantité d'encre, passage du rouleau et défauts fréquents."
 category: "techniques"
 keyword: "encrage linogravure"
 order: 8
@@ -75,7 +75,7 @@ La plupart des premiers défauts peuvent se travailler sans modifier la gravure.
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — méthode d'encrage](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
 - [Jackson's Art — introduction à l'impression en relief](https://www.jacksonsart.com/a-guide-to-printmaking)

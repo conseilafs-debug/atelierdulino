@@ -1,6 +1,6 @@
 ---
 title: "Comment choisir un rouleau encreur adapté à sa plaque ?"
-description: "Comment choisir un rouleau encreur adapté à sa plaque  : méthode pratique et critères pour progresser en linogravure."
+description: "Rouleau encreur : choisir la largeur, comprendre les matériaux et obtenir des aplats réguliers."
 category: "outils-materiel"
 keyword: "rouleau encreur linogravure"
 order: 6
@@ -77,7 +77,7 @@ Suivre les instructions du fabricant ; si possible, ranger le rouleau de sorte q
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Essdee — instructions et rouleaux encreurs](https://www.essdee.co.uk/instructions/)
 - [Jackson's Art — matériel d'impression en relief](https://www.jacksonsart.com/techniques/printmaking/relief-and-lino-printing)

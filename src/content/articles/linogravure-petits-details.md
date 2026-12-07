@@ -1,6 +1,6 @@
 ---
 title: "Comment graver des détails fins sans abîmer sa plaque ?"
-description: "Comment graver des détails fins sans abîmer sa plaque  : méthode pratique et critères pour progresser en linogravure."
+description: "Graver des détails fins : préparer son motif, adapter les gouges et conserver les reliefs fragiles."
 category: "techniques"
 keyword: "linogravure petits détails"
 order: 7
@@ -72,7 +72,7 @@ Un détail absent du tirage ne provient pas nécessairement d'une erreur de grav
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Jackson's Art — démonstration de la gravure](https://www.jacksonsart.com/blog/2024/10/11/a-guide-to-linocut-printmaking/)
 - [Essdee — outils et précautions](https://www.essdee.co.uk/lino-cutters-product-details/)

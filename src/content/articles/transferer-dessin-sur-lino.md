@@ -1,6 +1,6 @@
 ---
 title: "Comment transférer un dessin sur une plaque de linoléum ?"
-description: "Comment transférer un dessin sur une plaque de linoléum  : méthode pratique et critères pour progresser en linogravure."
+description: "Transférer un dessin sur du lino : effet miroir, techniques de report et préparation de la plaque."
 category: "techniques"
 keyword: "transférer dessin sur lino"
 order: 12
@@ -72,7 +72,7 @@ Poursuivre avec [le choix d'une plaque](/guides/plaque-linogravure-souple-ou-lin
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Jackson's Art — transfert et techniques](https://www.jacksonsart.com/en-au/a-guide-to-printmaking)
 - [Essdee — instructions de gravure](https://www.essdee.co.uk/instructions/)

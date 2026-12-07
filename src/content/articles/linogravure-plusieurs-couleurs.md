@@ -1,6 +1,6 @@
 ---
 title: "Réaliser une linogravure en plusieurs couleurs"
-description: "Réaliser une linogravure en plusieurs couleurs : méthode pratique et critères pour progresser en linogravure."
+description: "Linogravure en deux couleurs : plaques séparées, réduction, repérage et superposition des encres."
 category: "techniques"
 keyword: "linogravure plusieurs couleurs"
 order: 13
@@ -77,7 +77,7 @@ Pour compléter cette méthode, lisez [le transfert d'un dessin](/guides/transfe
 
 ## Sources et documentation technique
 
-Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+Références documentaires à examiner et à vérifier avant publication ; les consignes propres à un produit doivent être confirmées sur sa notice à jour.
 
 - [Jackson's Art — techniques de linogravure](https://www.jacksonsart.com/blog/2024/10/11/a-guide-to-linocut-printmaking/)
 - [Essdee — instructions générales](https://www.essdee.co.uk/instructions/)
