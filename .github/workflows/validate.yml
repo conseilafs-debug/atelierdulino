@@ -22,10 +22,13 @@ jobs:
         env:
           PUBLIC_SITE_URL: https://example.com
         run: npm run build
+      - name: Verifier les liens et metas des pages generees
+        run: node scripts/validate-build.mjs
       - name: Controler les fichiers generes
         run: |
           test -f dist/index.html
           test -f dist/guides/index.html
+          test -f dist/glossaire/index.html
           test -f dist/sitemap.xml
           test -f dist/robots.txt
           test -f dist/404.html
