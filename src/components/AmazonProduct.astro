@@ -1,0 +1,14 @@
+---
+import {amazonLink} from '../data/products.js';
+const {product}=Astro.props;
+const url=product?.verified===true?amazonLink(product?.asin):null;
+---
+{url&&<aside class="tile" aria-label="Produit affilié">
+  <p class="tag">Lien commercial</p>
+  <h3>{product.name}</h3>
+  {product.brand&&<p>Marque : {product.brand}</p>}
+  {product.summary&&<p>{product.summary}</p>}
+  <p class="meta">Informations vérifiées le {product.checkedAt}. Vérifiez les caractéristiques et conditions actuelles sur la fiche du vendeur.</p>
+  <a class="button" href={url} rel="sponsored nofollow noopener noreferrer" target="_blank" aria-label={'Voir '+product.name+' sur Amazon.fr (lien affilié)'}>Voir sur Amazon.fr</a>
+  <p><small>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</small></p>
+</aside>}
