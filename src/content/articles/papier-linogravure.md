@@ -69,3 +69,10 @@ Pour une édition destinée à être conservée longtemps, s'informer sur les ca
 ## Faut-il acheter un papier spécialisé ?
 
 Un papier d'impression dédié peut améliorer le confort de travail, mais un débutant peut apprendre en comparant plusieurs supports adaptés et facilement disponibles. Le meilleur point de départ est une petite quantité à tester. Pour une analyse complète du procédé, lisez [l'impression sans presse](/guides/imprimer-linogravure-sans-presse) et [le choix des encres](/guides/encre-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Jackson's Art — caractéristiques des papiers](https://www.jacksonsart.com/en-ca/a-guide-to-paper)
+- [Jackson's Art — papiers pour linogravure](https://www.jacksonsart.com/techniques/getting-started-with-lino-block-printing)

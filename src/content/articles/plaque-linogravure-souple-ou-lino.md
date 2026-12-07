@@ -75,3 +75,10 @@ Les petits fragments qui restent en relief doivent être suffisamment épais pou
 ## Une règle d'achat simple
 
 Commencer par une plaque dont la composition et les dimensions sont clairement documentées. S'il s'agit d'une pratique régulière, noter les références exactes pour pouvoir racheter le même support et comparer les résultats dans le temps. Les autres paramètres d'impression se trouvent dans [le guide de l'encrage](/guides/encrage-linogravure) et [le choix du papier](/guides/papier-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — linoléum traditionnel](https://www.essdee.co.uk/lino-product-details/)
+- [Jackson's Art — choix des supports](https://www.jacksonsart.com/techniques/printmaking/relief-and-lino-printing)

@@ -77,3 +77,10 @@ Ces étapes structurent l'essai, mais ne garantissent pas la tenue d'une encre d
 Une zone claire peut provenir de la texture de la fibre, d'une pression imparfaite ou d'un encrage trop léger. Une bordure floue peut indiquer un mouvement du tissu ou une diffusion de l'encre. Tester un seul paramètre à la fois permet d'éviter de conclure trop vite qu'il faut acheter un autre outil.
 
 Pour les outils, consultez [le choix de l'encre](/guides/encre-linogravure), [le rouleau encreur](/guides/rouleau-encreur-linogravure) et [l'impression manuelle](/guides/imprimer-linogravure-sans-presse).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Speedball — impression textile en relief](https://www.speedballart.com/fabric-block-printing-starter-kit/)
+- [Stanley Museum of Art — démonstration sur textile](https://stanleymuseum.uiowa.edu/news/2024/10/diy-block-printing)

@@ -77,3 +77,10 @@ Nettoyer les rouleaux entre deux formulations incompatibles. Réserver éventuel
 ## Stockage et précautions
 
 Refermer les contenants, respecter les indications de stockage et garder l'atelier ventilé conformément aux fiches produit. Ne pas utiliser de diluants ou de produits ménagers au hasard. Pour approfondir les gestes, lire [la préparation d'un film d'encre](/guides/encrage-linogravure) et [le nettoyage des outils](/guides/nettoyer-rouleau-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Jackson's Art — encres pour l'impression en relief](https://www.jacksonsart.com/a-guide-to-printmaking)
+- [Speedball — gammes d'encres pour impression en relief](https://www.speedballart.com/wp-content/uploads/2025/02/Speedball-Catalog-Block-Printing.pdf)

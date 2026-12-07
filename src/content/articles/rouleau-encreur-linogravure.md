@@ -74,3 +74,10 @@ Posséder deux rouleaux se justifie lorsqu'on travaille régulièrement avec des
 ## Ranger sans marquer le cylindre
 
 Suivre les instructions du fabricant ; si possible, ranger le rouleau de sorte que son revêtement ne soit pas comprimé pendant de longues périodes. Inspecter le cylindre avant chaque séance et éviter les produits de nettoyage non compatibles. Les principes de nettoyage sont détaillés dans [notre guide d'entretien](/guides/nettoyer-rouleau-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — instructions et rouleaux encreurs](https://www.essdee.co.uk/instructions/)
+- [Jackson's Art — matériel d'impression en relief](https://www.jacksonsart.com/techniques/printmaking/relief-and-lino-printing)

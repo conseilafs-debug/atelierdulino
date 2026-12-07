@@ -74,3 +74,10 @@ Ne jamais tenir la plaque avec les doigts devant la direction de coupe. Un déra
 ## Quand investir dans des gouges supplémentaires ?
 
 Identifier d'abord le geste impossible avec les outils actuels. Un profil plus fin sert si les contours demandent une précision que votre matériel ne permet pas ; un profil plus large est utile si vous évidez régulièrement de grandes zones. Avant un nouvel achat, vérifier que le problème ne vient pas plutôt de la conception du motif ou de la plaque. Pour préparer vos supports, consultez [la comparaison des plaques](/guides/plaque-linogravure-souple-ou-lino).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — gouges et utilisation](https://www.essdee.co.uk/lino-cutters-product-details/)
+- [Jackson's Art — principes de gravure](https://www.jacksonsart.com/blog/2024/10/11/a-guide-to-linocut-printmaking/)

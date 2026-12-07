@@ -73,3 +73,10 @@ Réaliser deux impressions successives du même petit motif : une avec l'outil m
 Avant d'envisager une presse, dessiner son encombrement sur la table et prévoir l'espace permettant de placer les feuilles et de nettoyer les outils. Une machine difficile à installer peut freiner la pratique régulière. Les accessoires transportables restent intéressants dans un petit atelier.
 
 Pour commencer simplement, voir [l'impression à la main](/guides/imprimer-linogravure-sans-presse) et [les papiers adaptés](/guides/papier-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — baren et impression sans presse](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
+- [Jackson's Art — pression et outils de gravure](https://www.jacksonsart.com/a-guide-to-printmaking)

@@ -117,3 +117,10 @@ Il est aussi judicieux de constituer un petit **carnet d'atelier** : noter la pl
 Une fois le premier projet défini, approfondir les points qui comptent réellement : [choisir un kit de débutant](/guides/kit-linogravure-debutant), [comprendre les gouges V et U](/guides/gouges-linogravure), [comparer les plaques](/guides/plaque-linogravure-souple-ou-lino), [sélectionner une encre](/guides/encre-linogravure) et [imprimer sans presse](/guides/imprimer-linogravure-sans-presse).
 
 Ces guides développent les critères techniques sans présenter comme vérifiés des prix, des notes ou des tests non réalisés.
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Jackson's Art — matériel de départ](https://www.jacksonsart.com/blog/2021/10/04/linocut-printmaking-for-beginners/)
+- [Essdee — mode d'emploi d'un kit](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)

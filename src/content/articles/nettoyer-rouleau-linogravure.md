@@ -76,3 +76,10 @@ Une gouge qui accroche brutalement ou nécessite beaucoup de force peut demander
 Un petit inventaire suffit : rouleau nettoyé, plaque identifiée, encre refermée, papier mis à sécher et gouges protégées. Prévoir un emplacement fixe pour chaque catégorie d'outil. L'organisation réduit le risque de contamination de couleur et prolonge la durée de vie de l'équipement.
 
 Pour approfondir, consultez [le guide des encres](/guides/encre-linogravure) et [le choix d'un rouleau](/guides/rouleau-encreur-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — instructions de nettoyage](https://www.essdee.co.uk/lino-product-details/)
+- [Jackson's Art — entretien du matériel](https://www.jacksonsart.com/blog/2021/10/04/linocut-printmaking-for-beginners/)

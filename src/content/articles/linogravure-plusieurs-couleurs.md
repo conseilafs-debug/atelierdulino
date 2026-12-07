@@ -74,3 +74,10 @@ Une encre qui semble sèche au toucher n'est pas nécessairement prête pour le 
 Si la deuxième plaque crée une bordure non souhaitée, vérifier la position du papier, les repères et l'orientation de chaque plaque. Réaliser des essais sur quelques feuilles avant de lancer une série. Une marge volontaire dans le dessin peut parfois rendre les petits décalages moins visibles.
 
 Pour compléter cette méthode, lisez [le transfert d'un dessin](/guides/transferer-dessin-sur-lino), [le choix du papier](/guides/papier-linogravure) et [l'encrage](/guides/encrage-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Jackson's Art — techniques de linogravure](https://www.jacksonsart.com/blog/2024/10/11/a-guide-to-linocut-printmaking/)
+- [Essdee — instructions générales](https://www.essdee.co.uk/instructions/)

@@ -69,3 +69,10 @@ Observer l'ensemble de la plaque avant de modifier la pression. En cas de doute,
 ## Pourquoi la presse peut attendre
 
 Tant que le format reste modeste et que les impressions manuelles conviennent, une presse n'est pas indispensable. L'intérêt d'une machine augmente avec le volume des tirages ou la difficulté à exercer une pression homogène. Pour décider, comparer [baren et presse](/guides/baren-linogravure) plutôt que d'acheter uniquement pour corriger un premier essai imparfait.
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — utilisation d'un baren](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
+- [Jackson's Art — impression à la main](https://www.jacksonsart.com/techniques/printmaking/relief-and-lino-printing)

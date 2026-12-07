@@ -69,3 +69,10 @@ Si une erreur apparaît, évaluer si la forme peut être simplifiée plutôt que
 ## Distinguer gravure et impression
 
 Un détail absent du tirage ne provient pas nécessairement d'une erreur de gravure. Vérifier la plaque avant l'encrage, puis une fois l'encre appliquée. Si le détail est encore net sur la plaque mais invisible sur papier, essayer un encrage plus mince et une pression maîtrisée. Pour ce diagnostic, consultez [l'encrage](/guides/encrage-linogravure) et [les profils de gouges](/guides/gouges-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Jackson's Art — démonstration de la gravure](https://www.jacksonsart.com/blog/2024/10/11/a-guide-to-linocut-printmaking/)
+- [Essdee — outils et précautions](https://www.essdee.co.uk/lino-cutters-product-details/)

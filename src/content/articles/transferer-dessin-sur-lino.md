@@ -69,3 +69,10 @@ Prendre une photo ou conserver une copie du dessin original peut aider à retrou
 Certaines techniques de transfert proposées en ligne utilisent des solvants. Elles ne conviennent pas nécessairement à toutes les plaques et peuvent exposer à des produits inadaptés. Sans instructions du fabricant, privilégier les méthodes mécaniques et les papiers de transfert plutôt que des recettes improvisées.
 
 Poursuivre avec [le choix d'une plaque](/guides/plaque-linogravure-souple-ou-lino) et [la gravure des détails fins](/guides/linogravure-petits-details).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Jackson's Art — transfert et techniques](https://www.jacksonsart.com/en-au/a-guide-to-printmaking)
+- [Essdee — instructions de gravure](https://www.essdee.co.uk/instructions/)

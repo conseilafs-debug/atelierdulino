@@ -79,3 +79,10 @@ L'exercice initial peut être un carré contenant une ligne fine, une courbe et 
 ## Décider entre kit et achats séparés
 
 Le kit simplifie la liste de courses. Les achats séparés permettent un contrôle plus précis sur chaque composant et facilitent le renouvellement des consommables. La bonne décision dépend de l'information disponible et de la fréquence de pratique prévue. Consultez aussi [le matériel indispensable](/guides/materiel-linogravure) et [le guide des gouges](/guides/gouges-linogravure) pour décoder les composants.
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — contenu d'un kit de linogravure](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
+- [Essdee — kit d'initiation](https://www.essdee.co.uk/linocut-taster-kit-product-details/)

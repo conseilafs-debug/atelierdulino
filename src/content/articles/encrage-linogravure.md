@@ -72,3 +72,10 @@ Quand on change de couleur, de plaque ou de formulation, nettoyer le rouleau sel
 ## Quand faut-il refaire la plaque ?
 
 La plupart des premiers défauts peuvent se travailler sans modifier la gravure. Si un sillon reste trop peu profond et continue de recevoir de l'encre après plusieurs réglages, un ajustement soigneux peut se justifier. Ne pas approfondir aveuglément une coupe : examiner d'abord sa position et la solidité des reliefs voisins. Retrouvez aussi [le choix du rouleau](/guides/rouleau-encreur-linogravure).
+
+## Sources et documentation technique
+
+Ces références permettent de recouper les principes et caractéristiques de matériel évoqués dans ce guide. Elles ont été consultées le 7 décembre 2026 ; les consignes propres à un produit doivent être vérifiées sur sa notice à jour.
+
+- [Essdee — méthode d'encrage](https://www.essdee.co.uk/lino-printing-essentials-kit-product-details/)
+- [Jackson's Art — introduction à l'impression en relief](https://www.jacksonsart.com/a-guide-to-printmaking)
